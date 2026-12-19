@@ -1,27 +1,27 @@
 {
  "last_run": {
-  "at": "2026-12-20T00:07:16+09:00",
+  "at": "2026-12-20T01:07:24+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 71,
-   "http_requests": 85,
+   "comment_ok": 187,
+   "http_requests": 207,
    "like_fail": 0,
-   "like_ok": 71,
+   "like_ok": 187,
    "matched": 38,
-   "naver_items": 349,
+   "naver_items": 342,
    "new": 0,
    "page_fetches": 0,
-   "refreshed": 71,
+   "refreshed": 187,
    "search_calls": 10,
    "search_items": 1000,
-   "seconds": 26.2
+   "seconds": 41.1
   }
  },
- "last_search_ok": "2026-12-20T00:07:16+09:00",
+ "last_search_ok": "2026-12-20T01:07:24+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
