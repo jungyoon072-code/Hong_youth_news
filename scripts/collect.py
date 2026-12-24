@@ -124,7 +124,7 @@ SEARCH_OVERLAP_HOURS = 3
 LATEST_QUERY_COUNT = 10        # 최신순은 검색어 목록의 앞쪽 10개면 충분합니다
 
 # 돌아가며 찾기: 검색어를 다시 부르는 간격(시간)의 하한·상한, 결과 나이 중앙값에 곱하는 비율
-SWEEP_GAP_MIN, SWEEP_GAP_MAX, SWEEP_GAP_RATE = 0.55, 6.0, 0.7
+SWEEP_GAP_MIN, SWEEP_GAP_MAX, SWEEP_GAP_RATE = 0.55, 8.0, 0.7
 SWEEP_STOP_AFTER = 2           # 모을 기사가 없는 쪽이 이만큼 이어지면 그 검색어는 그만 봅니다
 
 
