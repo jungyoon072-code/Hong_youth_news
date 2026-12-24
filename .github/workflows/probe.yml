@@ -1,0 +1,30 @@
+name: 시험 측정 (2027년 검색 조건)
+
+on:
+  push:
+    branches: [test/search-2027]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: probe-search-2027
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v7
+      - name: 측정
+        env:
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: python3 probe/probe_search.py
+      - name: 결과 저장
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add probe/result.json
+          git commit -q -m "측정 결과"
+          git push -q origin HEAD:test/search-2027
