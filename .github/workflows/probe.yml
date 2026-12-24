@@ -21,7 +21,6 @@ jobs:
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
         run: |
-          python3 probe/probe_rss.py || true
           python3 probe/probe_search.py
       - name: 결과 저장
         run: |
