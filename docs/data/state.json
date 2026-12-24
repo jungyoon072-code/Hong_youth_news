@@ -6,37 +6,37 @@
    "top20_missed": 0
   },
   "2026-12-25": {
-   "all": 12,
-   "missed": 0,
-   "top20_missed": 0
+   "all": 13,
+   "missed": 1,
+   "top20_missed": 1
   }
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2026-12-25T08:07:25+09:00",
+  "at": "2026-12-25T08:26:26+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 542,
-   "http_requests": 641,
+   "comment_ok": 232,
+   "http_requests": 276,
    "like_fail": 0,
-   "like_ok": 542,
-   "matched": 90,
+   "like_ok": 232,
+   "matched": 59,
    "new": 1,
    "page_fetches": 0,
-   "refreshed": 542,
-   "search_calls": 71,
-   "search_today": 1002,
-   "seconds": 103.8,
-   "sweep_calls": 59,
+   "refreshed": 232,
+   "search_calls": 32,
+   "search_today": 1034,
+   "seconds": 58.7,
+   "sweep_calls": 20,
    "sweep_failed": 0,
-   "sweep_queries": 8
+   "sweep_queries": 2
   }
  },
- "last_search_ok": "2026-12-25T08:07:25+09:00",
+ "last_search_ok": "2026-12-25T08:26:26+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
@@ -137,7 +137,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 1002,
+  "calls": 1034,
   "date": "2026-12-25"
  },
  "sweep_book": {
@@ -214,8 +214,8 @@
    "span": 17.1
   },
   "청년 국민의힘": {
-   "at": "2026-12-25T02:07:17+09:00",
-   "span": 9.2
+   "at": "2026-12-25T08:26:26+09:00",
+   "span": 14.8
   },
   "청년 국회의원": {
    "at": "2026-12-25T03:40:36+09:00",
@@ -342,8 +342,8 @@
    "span": 35.9
   },
   "청년 장관": {
-   "at": "2026-12-25T01:07:17+09:00",
-   "span": 10.7
+   "at": "2026-12-25T08:26:26+09:00",
+   "span": 16.6
   },
   "청년 적금": {
    "at": "2026-12-25T06:07:32+09:00",
