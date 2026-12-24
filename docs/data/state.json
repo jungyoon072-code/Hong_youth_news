@@ -1,31 +1,37 @@
 {
- "compare": {},
+ "compare": {
+  "2026-12-24": {
+   "all": 5,
+   "missed": 0,
+   "top20_missed": 0
+  }
+ },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2026-12-24T14:18:10+09:00",
+  "at": "2026-12-24T14:27:15+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 325,
-   "http_requests": 371,
+   "comment_ok": 332,
+   "http_requests": 400,
    "like_fail": 0,
-   "like_ok": 325,
-   "matched": 82,
-   "new": 0,
+   "like_ok": 332,
+   "matched": 77,
+   "new": 5,
    "page_fetches": 0,
-   "refreshed": 325,
-   "search_calls": 29,
-   "search_today": 692,
-   "seconds": 90.2,
-   "sweep_calls": 0,
+   "refreshed": 332,
+   "search_calls": 51,
+   "search_today": 743,
+   "seconds": 102.3,
+   "sweep_calls": 22,
    "sweep_failed": 0,
-   "sweep_queries": 0
+   "sweep_queries": 3
   }
  },
- "last_search_ok": "2026-12-24T14:18:10+09:00",
+ "last_search_ok": "2026-12-24T14:27:15+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
@@ -126,7 +132,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 692,
+  "calls": 743,
   "date": "2026-12-24"
  },
  "sweep_book": {
@@ -135,8 +141,8 @@
    "span": 4.4
   },
   "청년": {
-   "at": "2026-12-24T14:10:17+09:00",
-   "span": 0.4
+   "at": "2026-12-24T14:27:15+09:00",
+   "span": 0.2
   },
   "청년 1인가구": {
    "at": "2026-12-24T14:10:17+09:00",
@@ -387,8 +393,8 @@
    "span": 17.8
   },
   "청년 지원": {
-   "at": "2026-12-24T14:10:17+09:00",
-   "span": 0.8
+   "at": "2026-12-24T14:27:15+09:00",
+   "span": 0.6
   },
   "청년 집값": {
    "at": "2026-12-24T14:10:17+09:00",
@@ -439,7 +445,7 @@
    "span": 65.7
   },
   "청년들": {
-   "at": "2026-12-24T14:10:17+09:00",
+   "at": "2026-12-24T14:27:15+09:00",
    "span": 0.4
   },
   "청년세대": {
