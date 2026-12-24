@@ -8,6 +8,7 @@ import json
 import os
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import timedelta
 from pathlib import Path
 
@@ -68,17 +69,16 @@ def main():
                 out["truth"][f"{p[0]}_{p[1]}"] = [C.iso(d), "지금"]
     log(f"정답 {len(out['truth'])}건 (최신순 호출 {calls}회)")
 
-    # 2) 새 조건: 정렬 지정 없이(정확도순) 20건씩 200건까지
-    n = 0
-    for q in qs:
+    # 2) 새 조건: 정렬 지정 없이(정확도순) 20건씩 200건까지 — 6개씩 동시에
+    n = [0]
+
+    def one(q):
         rows = []
         for start in range(1, 182, 20):
             st, body = s.get({"query": q, "display": 20, "start": start}, retries=1)
-            n += 1
+            n[0] += 1
             if st != 200:
                 log(f"'{q}' {start}: HTTP {st} {body[:120]}")
-                if st == 429:
-                    time.sleep(3)
                 break
             items = json.loads(body).get("items") or []
             for it in items:
@@ -87,8 +87,12 @@ def main():
                 rows.append([key, int(tm), int(bool(p)), C.iso(d)])
             if len(items) < 20:
                 break
-        out["sim"][q] = rows
-    log(f"정확도순 검색어 {len(qs)}개 · 호출 {n}회")
+        return q, rows
+    t0 = time.time()
+    with ThreadPoolExecutor(6) as ex:
+        for q, rows in ex.map(one, qs):
+            out["sim"][q] = rows
+    log(f"정확도순 검색어 {len(qs)}개 · 호출 {n[0]}회 · {time.time() - t0:.0f}초")
     dst = Path("probe/result.json")
     dst.write_text(json.dumps(out, ensure_ascii=False), encoding="utf-8")
     log(f"저장 {dst} {dst.stat().st_size} bytes")
