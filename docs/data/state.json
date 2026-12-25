@@ -6,37 +6,37 @@
    "top20_missed": 0
   },
   "2026-12-25": {
-   "all": 43,
-   "missed": 0,
+   "all": 44,
+   "missed": 1,
    "top20_missed": 0
   }
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2026-12-25T14:49:58+09:00",
+  "at": "2026-12-25T15:07:17+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 124,
-   "http_requests": 207,
+   "comment_ok": 115,
+   "http_requests": 140,
    "like_fail": 0,
-   "like_ok": 124,
-   "matched": 89,
-   "new": 4,
+   "like_ok": 115,
+   "matched": 50,
+   "new": 1,
    "page_fetches": 0,
-   "refreshed": 124,
-   "search_calls": 76,
-   "search_today": 1799,
-   "seconds": 61.5,
-   "sweep_calls": 64,
+   "refreshed": 115,
+   "search_calls": 19,
+   "search_today": 1818,
+   "seconds": 39.8,
+   "sweep_calls": 7,
    "sweep_failed": 0,
-   "sweep_queries": 8
+   "sweep_queries": 1
   }
  },
- "last_search_ok": "2026-12-25T14:49:58+09:00",
+ "last_search_ok": "2026-12-25T15:07:17+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
@@ -137,7 +137,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 1799,
+  "calls": 1818,
   "date": "2026-12-25"
  },
  "sweep_book": {
@@ -370,8 +370,8 @@
    "span": 12.5
   },
   "청년 정치": {
-   "at": "2026-12-25T13:07:15+09:00",
-   "span": 3.2
+   "at": "2026-12-25T15:07:17+09:00",
+   "span": 4.3
   },
   "청년 제주": {
    "at": "2026-12-25T10:07:16+09:00",
