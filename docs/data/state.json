@@ -11,37 +11,37 @@
    "top20_missed": 0
   },
   "2026-12-26": {
-   "all": 68,
-   "missed": 0,
-   "top20_missed": 0
+   "all": 72,
+   "missed": 4,
+   "top20_missed": 1
   }
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2026-12-26T14:07:26+09:00",
+  "at": "2026-12-26T14:42:51+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 162,
-   "http_requests": 463,
+   "comment_ok": 106,
+   "http_requests": 127,
    "like_fail": 0,
-   "like_ok": 162,
-   "matched": 328,
-   "new": 11,
+   "like_ok": 106,
+   "matched": 85,
+   "new": 4,
    "page_fetches": 0,
-   "refreshed": 162,
-   "search_calls": 292,
-   "search_today": 1596,
-   "seconds": 110.5,
-   "sweep_calls": 278,
+   "refreshed": 106,
+   "search_calls": 15,
+   "search_today": 1611,
+   "seconds": 41.7,
+   "sweep_calls": 0,
    "sweep_failed": 0,
-   "sweep_queries": 31
+   "sweep_queries": 0
   }
  },
- "last_search_ok": "2026-12-26T14:07:26+09:00",
+ "last_search_ok": "2026-12-26T14:42:51+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
@@ -142,7 +142,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 1596,
+  "calls": 1611,
   "date": "2026-12-26"
  },
  "sweep_book": {
