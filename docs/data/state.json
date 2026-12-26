@@ -11,37 +11,37 @@
    "top20_missed": 0
   },
   "2026-12-26": {
-   "all": 95,
+   "all": 96,
    "missed": 0,
    "top20_missed": 0
   }
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2026-12-26T21:52:39+09:00",
+  "at": "2026-12-26T22:07:19+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 96,
-   "http_requests": 394,
+   "comment_ok": 175,
+   "http_requests": 207,
    "like_fail": 0,
-   "like_ok": 96,
-   "matched": 300,
-   "new": 0,
+   "like_ok": 175,
+   "matched": 72,
+   "new": 1,
    "page_fetches": 0,
-   "refreshed": 96,
-   "search_calls": 293,
-   "search_today": 2532,
-   "seconds": 116.0,
-   "sweep_calls": 281,
+   "refreshed": 175,
+   "search_calls": 23,
+   "search_today": 2555,
+   "seconds": 72.3,
+   "sweep_calls": 13,
    "sweep_failed": 0,
-   "sweep_queries": 32
+   "sweep_queries": 2
   }
  },
- "last_search_ok": "2026-12-26T21:52:39+09:00",
+ "last_search_ok": "2026-12-26T22:07:19+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
@@ -142,7 +142,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 2532,
+  "calls": 2555,
   "date": "2026-12-26"
  },
  "sweep_book": {
@@ -171,8 +171,8 @@
    "span": 46.4
   },
   "청년 강원": {
-   "at": "2026-12-26T20:07:16+09:00",
-   "span": 3.1
+   "at": "2026-12-26T22:07:19+09:00",
+   "span": 5.5
   },
   "청년 개최": {
    "at": "2026-12-26T17:07:17+09:00",
@@ -219,8 +219,8 @@
    "span": 56.1
   },
   "청년 국민의힘": {
-   "at": "2026-12-26T19:07:17+09:00",
-   "span": 4.4
+   "at": "2026-12-26T22:07:19+09:00",
+   "span": 6.0
   },
   "청년 국회의원": {
    "at": "2026-12-26T20:07:16+09:00",
