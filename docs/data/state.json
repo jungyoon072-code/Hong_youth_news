@@ -23,32 +23,32 @@
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2026-12-27T03:00:52+09:00",
+  "at": "2026-12-27T03:07:16+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 93,
-   "http_requests": 247,
-   "like_fail": 2,
-   "like_ok": 91,
-   "matched": 90,
+   "comment_ok": 5,
+   "http_requests": 16,
+   "like_fail": 0,
+   "like_ok": 5,
+   "matched": 53,
    "new": 0,
    "page_fetches": 0,
-   "refreshed": 93,
-   "search_calls": 45,
-   "search_today": 279,
-   "seconds": 85.9,
-   "sweep_calls": 35,
+   "refreshed": 5,
+   "search_calls": 10,
+   "search_today": 289,
+   "seconds": 17.5,
+   "sweep_calls": 0,
    "sweep_failed": 0,
-   "sweep_queries": 6
+   "sweep_queries": 0
   }
  },
- "last_search_ok": "2026-12-27T03:00:52+09:00",
+ "last_search_ok": "2026-12-27T03:07:16+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
- "like_mode": "single",
+ "like_mode": "comma",
  "like_service": "NEWS",
  "press": {
   "001": "연합뉴스",
@@ -147,7 +147,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 279,
+  "calls": 289,
   "date": "2026-12-27"
  },
  "sweep_book": {
