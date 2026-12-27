@@ -21,37 +21,37 @@
    "top20_missed": 0
   },
   "2026-12-28": {
-   "all": 16,
+   "all": 17,
    "missed": 0,
    "top20_missed": 0
   }
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2026-12-28T05:07:18+09:00",
+  "at": "2026-12-28T05:37:10+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 116,
-   "http_requests": 222,
+   "comment_ok": 298,
+   "http_requests": 344,
    "like_fail": 0,
-   "like_ok": 116,
-   "matched": 81,
-   "new": 6,
+   "like_ok": 298,
+   "matched": 45,
+   "new": 1,
    "page_fetches": 0,
-   "refreshed": 116,
-   "search_calls": 100,
-   "search_today": 534,
-   "seconds": 64.1,
-   "sweep_calls": 90,
+   "refreshed": 298,
+   "search_calls": 31,
+   "search_today": 565,
+   "seconds": 73.6,
+   "sweep_calls": 21,
    "sweep_failed": 0,
-   "sweep_queries": 13
+   "sweep_queries": 3
   }
  },
- "last_search_ok": "2026-12-28T05:07:18+09:00",
+ "last_search_ok": "2026-12-28T05:37:10+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
@@ -152,7 +152,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 534,
+  "calls": 565,
   "date": "2026-12-28"
  },
  "sweep_book": {
@@ -221,8 +221,8 @@
    "span": 107.0
   },
   "청년 광주": {
-   "at": "2026-12-28T01:03:18+09:00",
-   "span": 6.9
+   "at": "2026-12-28T05:37:10+09:00",
+   "span": 11.0
   },
   "청년 구직": {
    "at": "2026-12-28T04:07:30+09:00",
@@ -357,8 +357,8 @@
    "span": 18.5
   },
   "청년 장관": {
-   "at": "2026-12-27T23:07:19+09:00",
-   "span": 9.4
+   "at": "2026-12-28T05:37:10+09:00",
+   "span": 14.4
   },
   "청년 적금": {
    "at": "2026-12-27T22:07:30+09:00",
@@ -469,8 +469,8 @@
    "span": 4.5
   },
   "청년세대": {
-   "at": "2026-12-28T00:07:20+09:00",
-   "span": 7.7
+   "at": "2026-12-28T05:37:10+09:00",
+   "span": 12.8
   },
   "청년의 날": {
    "at": "2026-12-28T03:07:15+09:00",
