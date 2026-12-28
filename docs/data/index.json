@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:07:27+09:00",
+ "updated": "2026-12-28T19:07:25+09:00",
  "site_title": "청년 뉴스 댓글 랭킹",
  "title_keywords": [
   "청년"
@@ -28,12 +28,12 @@
  },
  "days": {
   "2026-12-28": {
-   "count": 337,
-   "comments": 2848
+   "count": 345,
+   "comments": 3012
   },
   "2026-12-27": {
    "count": 101,
-   "comments": 1832
+   "comments": 1835
   },
   "2026-12-26": {
    "count": 97,
@@ -291,24 +291,24 @@
  "status": {
   "level": "ok",
   "message": "정상",
-  "at": "2026-12-28T18:07:27+09:00",
+  "at": "2026-12-28T19:07:25+09:00",
   "stats": {
-   "search_calls": 314,
-   "search_today": 3315,
-   "sweep_calls": 263,
-   "sweep_queries": 44,
+   "search_calls": 267,
+   "search_today": 3582,
+   "sweep_calls": 219,
+   "sweep_queries": 42,
    "sweep_failed": 0,
-   "matched": 154,
-   "new": 15,
-   "refreshed": 533,
-   "comment_ok": 533,
+   "matched": 97,
+   "new": 8,
+   "refreshed": 443,
+   "comment_ok": 443,
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "like_ok": 533,
+   "like_ok": 443,
    "like_fail": 0,
    "page_fetches": 0,
-   "http_requests": 874,
-   "seconds": 203.5
+   "http_requests": 733,
+   "seconds": 175.2
   },
   "errors": []
  }
