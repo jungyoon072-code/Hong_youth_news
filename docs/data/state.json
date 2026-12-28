@@ -26,37 +26,37 @@
    "top20_missed": 0
   },
   "2026-12-29": {
-   "all": 8,
-   "missed": 0,
-   "top20_missed": 0
+   "all": 9,
+   "missed": 1,
+   "top20_missed": 1
   }
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2026-12-29T03:55:46+09:00",
+  "at": "2026-12-29T04:07:30+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 369,
-   "http_requests": 500,
+   "comment_ok": 494,
+   "http_requests": 551,
    "like_fail": 0,
-   "like_ok": 369,
-   "matched": 68,
-   "new": 0,
+   "like_ok": 494,
+   "matched": 26,
+   "new": 1,
    "page_fetches": 0,
-   "refreshed": 369,
-   "search_calls": 112,
-   "search_today": 564,
-   "seconds": 108.7,
-   "sweep_calls": 102,
+   "refreshed": 494,
+   "search_calls": 32,
+   "search_today": 596,
+   "seconds": 85.9,
+   "sweep_calls": 22,
    "sweep_failed": 0,
-   "sweep_queries": 16
+   "sweep_queries": 4
   }
  },
- "last_search_ok": "2026-12-29T03:55:46+09:00",
+ "last_search_ok": "2026-12-29T04:07:30+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
@@ -158,7 +158,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 564,
+  "calls": 596,
   "date": "2026-12-29"
  },
  "sweep_book": {
@@ -195,8 +195,8 @@
    "span": 3.7
   },
   "청년 건강": {
-   "at": "2026-12-29T00:07:20+09:00",
-   "span": 6.1
+   "at": "2026-12-29T04:07:30+09:00",
+   "span": 9.9
   },
   "청년 결혼": {
    "at": "2026-12-29T03:07:26+09:00",
@@ -279,8 +279,8 @@
    "span": 6.6
   },
   "청년 대학생": {
-   "at": "2026-12-29T00:07:20+09:00",
-   "span": 6.1
+   "at": "2026-12-29T04:07:30+09:00",
+   "span": 9.4
   },
   "청년 모집": {
    "at": "2026-12-29T01:07:27+09:00",
@@ -359,8 +359,8 @@
    "span": 5.5
   },
   "청년 작가": {
-   "at": "2026-12-29T00:07:20+09:00",
-   "span": 6.1
+   "at": "2026-12-29T04:07:30+09:00",
+   "span": 9.7
   },
   "청년 장관": {
    "at": "2026-12-29T03:55:46+09:00",
@@ -399,8 +399,8 @@
    "span": 7.9
   },
   "청년 조례": {
-   "at": "2026-12-29T00:07:20+09:00",
-   "span": 6.1
+   "at": "2026-12-29T04:07:30+09:00",
+   "span": 10.1
   },
   "청년 졸업": {
    "at": "2026-12-29T00:07:20+09:00",
