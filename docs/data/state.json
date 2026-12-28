@@ -21,37 +21,37 @@
    "top20_missed": 0
   },
   "2026-12-28": {
-   "all": 319,
-   "missed": 8,
+   "all": 322,
+   "missed": 9,
    "top20_missed": 0
   }
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2026-12-28T16:59:29+09:00",
+  "at": "2026-12-28T17:07:18+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 589,
-   "http_requests": 889,
+   "comment_ok": 3,
+   "http_requests": 65,
    "like_fail": 0,
-   "like_ok": 589,
-   "matched": 231,
-   "new": 10,
-   "page_fetches": 0,
-   "refreshed": 589,
-   "search_calls": 270,
-   "search_today": 2941,
-   "seconds": 215.4,
-   "sweep_calls": 222,
+   "like_ok": 3,
+   "matched": 121,
+   "new": 3,
+   "page_fetches": 1,
+   "refreshed": 3,
+   "search_calls": 60,
+   "search_today": 3001,
+   "seconds": 69.1,
+   "sweep_calls": 17,
    "sweep_failed": 0,
-   "sweep_queries": 40
+   "sweep_queries": 3
   }
  },
- "last_search_ok": "2026-12-28T16:59:29+09:00",
+ "last_search_ok": "2026-12-28T17:07:18+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
@@ -130,6 +130,7 @@
   "469": "한국일보",
   "584": "동아사이언스",
   "586": "시사저널",
+  "607": "뉴스타파",
   "629": "더팩트",
   "648": "비즈워치",
   "654": "강원도민일보",
@@ -152,7 +153,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 2941,
+  "calls": 3001,
   "date": "2026-12-28"
  },
  "sweep_book": {
@@ -241,7 +242,7 @@
    "span": 19.5
   },
   "청년 금융": {
-   "at": "2026-12-28T16:07:18+09:00",
+   "at": "2026-12-28T17:07:18+09:00",
    "span": 1.7
   },
   "청년 남성": {
@@ -441,8 +442,8 @@
    "span": 5.0
   },
   "청년 충북": {
-   "at": "2026-12-28T09:57:52+09:00",
-   "span": 10.5
+   "at": "2026-12-28T17:07:18+09:00",
+   "span": 3.9
   },
   "청년 취업": {
    "at": "2026-12-28T16:59:29+09:00",
@@ -469,8 +470,8 @@
    "span": 0.1
   },
   "청년세대": {
-   "at": "2026-12-28T16:07:18+09:00",
-   "span": 1.8
+   "at": "2026-12-28T17:07:18+09:00",
+   "span": 1.1
   },
   "청년의 날": {
    "at": "2026-12-28T16:59:29+09:00",
