@@ -21,37 +21,37 @@
    "top20_missed": 0
   },
   "2026-12-28": {
-   "all": 108,
-   "missed": 2,
+   "all": 130,
+   "missed": 4,
    "top20_missed": 0
   }
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2026-12-28T09:57:52+09:00",
+  "at": "2026-12-28T10:07:19+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 188,
-   "http_requests": 290,
+   "comment_ok": 211,
+   "http_requests": 263,
    "like_fail": 0,
-   "like_ok": 188,
-   "matched": 118,
-   "new": 75,
+   "like_ok": 211,
+   "matched": 136,
+   "new": 22,
    "page_fetches": 0,
-   "refreshed": 188,
-   "search_calls": 92,
-   "search_today": 1115,
-   "seconds": 91.5,
-   "sweep_calls": 63,
+   "refreshed": 211,
+   "search_calls": 41,
+   "search_today": 1156,
+   "seconds": 130.7,
+   "sweep_calls": 10,
    "sweep_failed": 0,
-   "sweep_queries": 8
+   "sweep_queries": 1
   }
  },
- "last_search_ok": "2026-12-28T09:57:52+09:00",
+ "last_search_ok": "2026-12-28T10:07:19+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
@@ -152,7 +152,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 1115,
+  "calls": 1156,
   "date": "2026-12-28"
  },
  "sweep_book": {
@@ -349,8 +349,8 @@
    "span": 87.1
   },
   "청년 일자리": {
-   "at": "2026-12-28T03:07:15+09:00",
-   "span": 10.3
+   "at": "2026-12-28T10:07:19+09:00",
+   "span": 0.4
   },
   "청년 작가": {
    "at": "2026-12-28T03:07:15+09:00",
