@@ -38,30 +38,30 @@
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2026-12-30T09:07:16+09:00",
+  "at": "2026-12-30T09:29:21+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 264,
-   "http_requests": 384,
+   "comment_ok": 307,
+   "http_requests": 356,
    "like_fail": 0,
-   "like_ok": 264,
-   "matched": 68,
-   "new": 8,
+   "like_ok": 307,
+   "matched": 36,
+   "new": 0,
    "page_fetches": 0,
-   "refreshed": 264,
-   "search_calls": 106,
-   "search_today": 1271,
-   "seconds": 102.8,
-   "sweep_calls": 84,
+   "refreshed": 307,
+   "search_calls": 33,
+   "search_today": 1304,
+   "seconds": 79.7,
+   "sweep_calls": 11,
    "sweep_failed": 0,
-   "sweep_queries": 12
+   "sweep_queries": 4
   }
  },
- "last_search_ok": "2026-12-30T09:07:16+09:00",
+ "last_search_ok": "2026-12-30T09:29:21+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
@@ -163,7 +163,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 1271,
+  "calls": 1304,
   "date": "2026-12-30"
  },
  "sweep_book": {
@@ -172,8 +172,8 @@
    "span": 11.8
   },
   "청년": {
-   "at": "2026-12-30T09:07:16+09:00",
-   "span": 0.4
+   "at": "2026-12-30T09:29:21+09:00",
+   "span": 0.1
   },
   "청년 1인가구": {
    "at": "2026-12-30T03:07:16+09:00",
@@ -392,8 +392,8 @@
    "span": 12.9
   },
   "청년 정책": {
-   "at": "2026-12-30T08:07:19+09:00",
-   "span": 2.1
+   "at": "2026-12-30T09:29:21+09:00",
+   "span": 0.6
   },
   "청년 정치": {
    "at": "2026-12-30T07:07:19+09:00",
@@ -424,8 +424,8 @@
    "span": 7.7
   },
   "청년 지원": {
-   "at": "2026-12-30T09:07:16+09:00",
-   "span": 0.9
+   "at": "2026-12-30T09:29:21+09:00",
+   "span": 0.1
   },
   "청년 집값": {
    "at": "2026-12-30T06:07:20+09:00",
@@ -476,8 +476,8 @@
    "span": 39.7
   },
   "청년들": {
-   "at": "2026-12-30T09:07:16+09:00",
-   "span": 0.4
+   "at": "2026-12-30T09:29:21+09:00",
+   "span": 0.1
   },
   "청년세대": {
    "at": "2026-12-30T05:07:19+09:00",
