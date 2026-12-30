@@ -36,39 +36,39 @@
    "top20_missed": 0
   },
   "2026-12-31": {
-   "all": 14,
+   "all": 15,
    "missed": 0,
    "top20_missed": 0
   }
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2026-12-31T07:00:12+09:00",
+  "at": "2026-12-31T07:07:16+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 205,
-   "http_requests": 328,
+   "comment_ok": 1,
+   "http_requests": 25,
    "like_fail": 0,
-   "like_ok": 205,
-   "matched": 89,
+   "like_ok": 1,
+   "matched": 24,
    "new": 1,
    "page_fetches": 0,
-   "refreshed": 205,
-   "search_calls": 112,
-   "search_today": 981,
-   "seconds": 73.8,
-   "sweep_calls": 100,
+   "refreshed": 1,
+   "search_calls": 23,
+   "search_today": 1004,
+   "seconds": 27.5,
+   "sweep_calls": 11,
    "sweep_failed": 0,
-   "sweep_queries": 15
+   "sweep_queries": 2
   }
  },
- "last_search_ok": "2026-12-31T07:00:12+09:00",
+ "last_search_ok": "2026-12-31T07:07:16+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
- "like_mode": "comma",
+ "like_mode": "single",
  "like_service": "NEWS",
  "press": {
   "001": "연합뉴스",
@@ -168,7 +168,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 981,
+  "calls": 1004,
   "date": "2026-12-31"
  },
  "sweep_book": {
@@ -205,8 +205,8 @@
    "span": 11.5
   },
   "청년 건강": {
-   "at": "2026-12-31T04:07:18+09:00",
-   "span": 4.6
+   "at": "2026-12-31T07:07:16+09:00",
+   "span": 7.0
   },
   "청년 결혼": {
    "at": "2026-12-31T05:07:34+09:00",
@@ -437,8 +437,8 @@
    "span": 58.6
   },
   "청년 창업": {
-   "at": "2026-12-31T03:07:18+09:00",
-   "span": 6.0
+   "at": "2026-12-31T07:07:16+09:00",
+   "span": 11.7
   },
   "청년 채용": {
    "at": "2026-12-31T05:07:34+09:00",
