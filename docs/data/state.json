@@ -36,37 +36,37 @@
    "top20_missed": 0
   },
   "2026-12-31": {
-   "all": 170,
+   "all": 176,
    "missed": 2,
    "top20_missed": 0
   }
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2026-12-31T22:07:27+09:00",
+  "at": "2026-12-31T23:07:17+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 247,
-   "http_requests": 423,
+   "comment_ok": 371,
+   "http_requests": 442,
    "like_fail": 0,
-   "like_ok": 247,
-   "matched": 60,
-   "new": 3,
+   "like_ok": 371,
+   "matched": 36,
+   "new": 6,
    "page_fetches": 0,
-   "refreshed": 247,
-   "search_calls": 163,
-   "search_today": 4470,
-   "seconds": 101.5,
-   "sweep_calls": 139,
+   "refreshed": 371,
+   "search_calls": 52,
+   "search_today": 4522,
+   "seconds": 101.9,
+   "sweep_calls": 30,
    "sweep_failed": 0,
-   "sweep_queries": 29
+   "sweep_queries": 4
   }
  },
- "last_search_ok": "2026-12-31T22:07:27+09:00",
+ "last_search_ok": "2026-12-31T23:07:17+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
@@ -168,7 +168,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 4470,
+  "calls": 4522,
   "date": "2026-12-31"
  },
  "sweep_book": {
@@ -177,8 +177,8 @@
    "span": 4.4
   },
   "청년": {
-   "at": "2026-12-31T22:07:27+09:00",
-   "span": 0.7
+   "at": "2026-12-31T23:07:17+09:00",
+   "span": 1.1
   },
   "청년 1인가구": {
    "at": "2026-12-31T22:07:27+09:00",
@@ -189,8 +189,8 @@
    "span": 2.5
   },
   "청년 {일}일": {
-   "at": "2026-12-31T22:07:27+09:00",
-   "span": 0.8
+   "at": "2026-12-31T23:07:17+09:00",
+   "span": 2.1
   },
   "청년 간담회": {
    "at": "2026-12-31T20:07:20+09:00",
@@ -245,8 +245,8 @@
    "span": 22.6
   },
   "청년 국민의힘": {
-   "at": "2026-12-31T22:07:27+09:00",
-   "span": 0.8
+   "at": "2026-12-31T23:07:17+09:00",
+   "span": 1.1
   },
   "청년 국회의원": {
    "at": "2026-12-31T21:07:19+09:00",
@@ -481,8 +481,8 @@
    "span": 68.8
   },
   "청년들": {
-   "at": "2026-12-31T22:07:27+09:00",
-   "span": 0.7
+   "at": "2026-12-31T23:07:17+09:00",
+   "span": 1.1
   },
   "청년세대": {
    "at": "2026-12-31T22:07:27+09:00",
