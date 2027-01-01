@@ -53,30 +53,30 @@
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2027-01-02T08:07:13+09:00",
+  "at": "2027-01-02T08:30:03+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 265,
-   "http_requests": 414,
+   "comment_ok": 81,
+   "http_requests": 116,
    "like_fail": 0,
-   "like_ok": 265,
-   "matched": 196,
-   "new": 2,
+   "like_ok": 81,
+   "matched": 26,
+   "new": 0,
    "page_fetches": 0,
-   "refreshed": 265,
-   "search_calls": 135,
-   "search_today": 842,
-   "seconds": 92.8,
-   "sweep_calls": 125,
+   "refreshed": 81,
+   "search_calls": 30,
+   "search_today": 872,
+   "seconds": 39.3,
+   "sweep_calls": 20,
    "sweep_failed": 0,
-   "sweep_queries": 17
+   "sweep_queries": 2
   }
  },
- "last_search_ok": "2027-01-02T08:07:13+09:00",
+ "last_search_ok": "2027-01-02T08:30:03+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
@@ -178,7 +178,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 842,
+  "calls": 872,
   "date": "2027-01-02"
  },
  "sweep_book": {
@@ -187,8 +187,8 @@
    "span": 13.9
   },
   "청년": {
-   "at": "2027-01-02T04:07:12+09:00",
-   "span": 6.2
+   "at": "2027-01-02T08:30:03+09:00",
+   "span": 3.5
   },
   "청년 1인가구": {
    "at": "2027-01-02T02:18:05+09:00",
@@ -491,8 +491,8 @@
    "span": 86.5
   },
   "청년들": {
-   "at": "2027-01-02T04:07:12+09:00",
-   "span": 6.2
+   "at": "2027-01-02T08:30:03+09:00",
+   "span": 3.5
   },
   "청년세대": {
    "at": "2027-01-02T07:07:13+09:00",
