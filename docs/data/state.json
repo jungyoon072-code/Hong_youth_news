@@ -46,37 +46,37 @@
    "top20_missed": 0
   },
   "2027-01-02": {
-   "all": 9,
-   "missed": 0,
-   "top20_missed": 0
+   "all": 11,
+   "missed": 2,
+   "top20_missed": 2
   }
  },
  "compare_from": "2026-12-24T14:10:17+09:00",
  "last_run": {
-  "at": "2027-01-02T08:30:03+09:00",
+  "at": "2027-01-02T09:07:14+09:00",
   "errors": [],
   "level": "ok",
   "message": "정상",
   "stats": {
    "comment_fail": 0,
    "comment_fail_new": 0,
-   "comment_ok": 81,
-   "http_requests": 116,
+   "comment_ok": 92,
+   "http_requests": 140,
    "like_fail": 0,
-   "like_ok": 81,
-   "matched": 26,
-   "new": 0,
+   "like_ok": 92,
+   "matched": 42,
+   "new": 2,
    "page_fetches": 0,
-   "refreshed": 81,
-   "search_calls": 30,
-   "search_today": 872,
-   "seconds": 39.3,
-   "sweep_calls": 20,
+   "refreshed": 92,
+   "search_calls": 43,
+   "search_today": 915,
+   "seconds": 39.2,
+   "sweep_calls": 31,
    "sweep_failed": 0,
-   "sweep_queries": 2
+   "sweep_queries": 4
   }
  },
- "last_search_ok": "2027-01-02T08:30:03+09:00",
+ "last_search_ok": "2027-01-02T09:07:14+09:00",
  "like_cid_fmt": "ne_{oid}_{aid}",
  "like_mode": "comma",
  "like_service": "NEWS",
@@ -178,7 +178,7 @@
   "wow": "흥미진진"
  },
  "search_usage": {
-  "calls": 872,
+  "calls": 915,
   "date": "2027-01-02"
  },
  "sweep_book": {
@@ -267,8 +267,8 @@
    "span": 11.2
   },
   "청년 금융": {
-   "at": "2027-01-02T03:07:11+09:00",
-   "span": 8.7
+   "at": "2027-01-02T09:07:14+09:00",
+   "span": 13.6
   },
   "청년 남성": {
    "at": "2027-01-02T08:07:13+09:00",
@@ -291,8 +291,8 @@
    "span": 11.1
   },
   "청년 대출": {
-   "at": "2027-01-02T01:07:16+09:00",
-   "span": 13.8
+   "at": "2027-01-02T09:07:14+09:00",
+   "span": 21.9
   },
   "청년 대통령": {
    "at": "2027-01-02T08:07:13+09:00",
@@ -347,8 +347,8 @@
    "span": 20.7
   },
   "청년 연금": {
-   "at": "2027-01-02T01:07:16+09:00",
-   "span": 19.1
+   "at": "2027-01-02T09:07:14+09:00",
+   "span": 26.1
   },
   "청년 울산": {
    "at": "2027-01-02T02:07:13+09:00",
@@ -451,8 +451,8 @@
    "span": 9.7
   },
   "청년 채용": {
-   "at": "2027-01-02T01:07:16+09:00",
-   "span": 18.1
+   "at": "2027-01-02T09:07:14+09:00",
+   "span": 25.1
   },
   "청년 최고위원": {
    "at": "2027-01-02T06:07:16+09:00",
